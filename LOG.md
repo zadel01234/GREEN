@@ -501,3 +501,7 @@ JS: structuredClone() is now widely supported and beats JSON.parse(JSON.stringif
 ## 2026-12-01
 
 MUI: theme.palette.mode-aware components should read from useTheme(), not hardcode hex values.
+
+## 2026-12-03
+
+React: keys should be stable and unique — array index keys break state when list order changes.
