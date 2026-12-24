@@ -585,3 +585,7 @@ JS: structuredClone() is now widely supported and beats JSON.parse(JSON.stringif
 ## 2026-12-23
 
 MUI: theme.palette.mode-aware components should read from useTheme(), not hardcode hex values.
+
+## 2026-12-24
+
+TypeScript: prefer `satisfies` over type assertions when you want inference AND type checking.
