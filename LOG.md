@@ -617,3 +617,7 @@ Expo: expo-notifications requires a physical device for push testing — simulat
 ## 2026-12-31
 
 Accessibility: focus outlines exist for a reason — hide them only if you provide an alternative focus style.
+
+## 2027-01-01
+
+MUI: sx prop values re-create objects on every render; use styled() for anything performance-sensitive.
