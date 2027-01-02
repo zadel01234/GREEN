@@ -621,3 +621,7 @@ Accessibility: focus outlines exist for a reason — hide them only if you provi
 ## 2027-01-01
 
 MUI: sx prop values re-create objects on every render; use styled() for anything performance-sensitive.
+
+## 2027-01-02
+
+Git: `git commit --fixup` + `git rebase -i --autosquash` keeps history clean when fixing earlier commits.
